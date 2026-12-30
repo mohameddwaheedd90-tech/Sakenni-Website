@@ -1,0 +1,340 @@
+/* ==========================================================================
+   SAKENNI - RENTAL ROOMS & PARTITIONS PAGE STYLES
+   Extends styles/design-system.css
+   ========================================================================== */
+
+.rooms-hero {
+    background-color: var(--slate-deep);
+    background-image: linear-gradient(120deg, var(--slate-ink) 0%, var(--slate-deep) 60%, var(--slate-primary) 100%);
+    color: var(--white);
+    padding: 40px 0 64px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 20px;
+}
+
+.breadcrumb a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.breadcrumb i {
+    font-size: 0.68rem;
+    opacity: 0.6;
+}
+
+.rooms-hero-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.rooms-eyebrow {
+    color: #F6A888;
+}
+
+.rooms-hero-title {
+    font-size: clamp(2rem, 3.6vw, 2.75rem);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.rooms-hero-subtitle {
+    color: var(--on-dark-muted);
+    font-size: 1.02rem;
+    max-width: 56ch;
+}
+
+.rooms-search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--white);
+    border-radius: var(--radius-md);
+    padding: 0 16px;
+    width: 100%;
+    max-width: 440px;
+    min-height: 54px;
+    box-shadow: var(--shadow-md);
+}
+
+.rooms-search-box i {
+    color: var(--slate-primary);
+    font-size: 0.96rem;
+}
+
+.rooms-search-box input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 0.95rem;
+    color: var(--ink);
+    padding: 12px 0;
+}
+
+.rooms-search-box input:focus {
+    outline: none;
+}
+
+.rooms-search-box input::placeholder {
+    color: #7D8796;
+}
+
+/* ---------- Filter Panel ---------- */
+.filter-section {
+    margin-top: -32px;
+    position: relative;
+    z-index: 10;
+}
+
+.filter-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px 18px;
+    box-shadow: var(--shadow-md);
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.filter-field label {
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--slate-ink);
+}
+
+.filter-control {
+    height: 44px;
+    padding: 0 12px;
+    background-color: var(--cream-light);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    font-size: 0.92rem;
+    color: var(--ink);
+    transition: border-color var(--t-fast), box-shadow var(--t-fast), background-color var(--t-fast);
+}
+
+.filter-control:hover {
+    border-color: var(--slate-primary);
+}
+
+.filter-control:focus {
+    outline: none;
+    background-color: var(--white);
+    border-color: var(--terracotta);
+    box-shadow: 0 0 0 3px rgba(217, 83, 30, 0.14);
+}
+
+.filter-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.filter-toolbar-left,
+.filter-toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.result-count {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.96rem;
+    color: var(--slate-ink);
+}
+
+.active-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    background-color: var(--cream);
+    border: 1px solid var(--border-strong);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--slate-ink);
+}
+
+.filter-chip button {
+    display: inline-flex;
+    align-items: center;
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+}
+
+.filter-chip button:hover {
+    color: var(--terracotta);
+}
+
+.chip-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 14px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background-color: var(--cream-light);
+    font-family: var(--font-display);
+    font-size: 0.87rem;
+    font-weight: 700;
+    color: var(--slate-ink);
+    transition: all var(--t-fast);
+}
+
+.chip-toggle-btn:hover {
+    border-color: var(--terracotta);
+    color: var(--terracotta);
+}
+
+.chip-toggle-btn.active {
+    background-color: var(--terracotta-soft);
+    border-color: var(--terracotta);
+    color: var(--terracotta-dark);
+}
+
+/* ---------- Results Grid ---------- */
+.results-section {
+    padding: 40px 0 80px;
+}
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Empty State */
+.empty-state {
+    display: none;
+    text-align: center;
+    background-color: var(--white);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-lg);
+    padding: 64px 24px;
+    margin: 12px 0 40px;
+}
+
+.empty-state-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background-color: var(--cream);
+    color: var(--slate-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+}
+
+.empty-state h2 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    color: var(--ink-secondary);
+    max-width: 46ch;
+    margin: 0 auto 24px;
+}
+
+/* UAE Cross-link Banner */
+.uae-banner {
+    margin-top: 56px;
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.uae-banner h2 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.uae-banner p {
+    color: var(--ink-secondary);
+    font-size: 0.96rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1060px) {
+    .filter-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .rooms-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .rooms-hero {
+        padding: 30px 0 56px;
+    }
+
+    .filter-card {
+        padding: 18px 16px;
+    }
+
+    .filter-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .rooms-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .uae-banner {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 460px) {
+    .filter-grid {
+        grid-template-columns: 1fr;
+    }
+}

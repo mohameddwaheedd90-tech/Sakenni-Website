@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakenni-سكنّي | Rental Apartments, Private Rooms &amp; Partitions</title>
+    <meta name="description" content="Discover rental apartments in the UAE and private rooms or partitions in Cairo and Giza with clear details and direct host inquiries on Sakenni.">
+    <meta property="og:title" content="Sakenni-سكنّي | Rental Apartments, Rooms &amp; Partitions">
+    <meta property="og:description" content="Simple, clear listings for rental apartments across the UAE and affordable rooms and partitions in Cairo.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234F6280'/%3E%3Cpath d='M16 7L6 15h3v10h5v-6h4v6h5V15h3L16 7z' fill='%23FFFFFF'/%3E%3Crect x='14' y='19' width='4' height='6' fill='%23D9531E'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../styles/design-system.css">
+    <link rel="stylesheet" href="../page-transition.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Sakenni-سكنّي",
+        "description": "Find rental apartments in the UAE and private rooms or partitions in Cairo and Giza.",
+        "email": "hello@sakenni.com",
+        "telephone": "+971509207829",
+        "sameAs": [
+            "https://www.facebook.com/profile.php?id=61592904162927&sk=about",
+            "https://www.instagram.com/sakenni_sharing/?hl=en"
+        ]
+    }
+    </script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand-link" aria-label="Sakenni Home">
+                <img src="../photos/sakenni-logo-nav.png" alt="Sakenni Sharing" class="brand-logo" width="221" height="36">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+                <a href="../Rental Rooms Page/rooms.html" class="nav-link">Rooms &amp; Apartments</a>
+                <a href="#AboutUs" class="nav-link">About us</a>
+                <a href="../Contact Page/contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="../Rental Rooms Page/rooms.html?saved=1" class="saved-nav-btn" aria-label="Saved listings" title="Saved listings">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <span class="saved-count" aria-live="polite">0</span>
+                </a>
+
+                <div id="navBtn" class="nav-auth-group">
+                    <a href="../Login-Sign up Page/login.html" class="btn btn-outline-light btn-sm auth-btn-link">Login</a>
+                    <a href="../Login-Sign up Page/login.html#signup" class="btn btn-primary btn-sm auth-btn-link">Sign up</a>
+
+                    <div id="accountArea" class="account-area">
+                        <button type="button" id="accountBtn" class="account-btn" aria-label="Account menu" aria-expanded="false">
+                            <span id="btnAvatar" class="account-btn-avatar">S</span>
+                            <span id="accountLabel" class="account-label"></span>
+                            <i class="fa-solid fa-chevron-down account-chevron" aria-hidden="true"></i>
+                        </button>
+                        <div id="accountMenu" class="account-menu" role="menu">
+                            <div class="account-menu-header">
+                                <div id="avatar" class="account-avatar">S</div>
+                                <div class="account-text">
+                                    <span id="accountName" class="account-name"></span>
+                                    <span id="accountEmail" class="account-email"></span>
+                                </div>
+                            </div>
+                            <div class="menu-divider"></div>
+                            <button id="logoutBtn" class="menu-item-btn" type="button" role="menuitem">
+                                <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+                                <span>Log out</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" id="mobileToggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE DRAWER -->
+    <div id="mobileBackdrop" class="mobile-backdrop" aria-hidden="true"></div>
+    <aside id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+        <div class="mobile-drawer-head">
+            <img src="../photos/sakenni-logo-nav.png" alt="Sakenni Sharing" class="brand-logo" width="184" height="30">
+            <button type="button" id="mobileDrawerClose" class="mobile-drawer-close" aria-label="Close menu">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-list">
+            <a href="index.html" class="mobile-nav-link active">Home <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            <a href="../Rental Rooms Page/rooms.html" class="mobile-nav-link">Rooms &amp; Apartments <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            <a href="../Rental Rooms Page/rooms.html?saved=1" class="mobile-nav-link">Saved Listings <i class="fa-regular fa-heart" aria-hidden="true"></i></a>
+            <a href="#AboutUs" class="mobile-nav-link">About us <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+            <a href="../Contact Page/contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        </nav>
+        <div class="mobile-drawer-footer">
+            <a href="../Login-Sign up Page/login.html" class="btn btn-outline-light btn-block">Login</a>
+            <a href="../Login-Sign up Page/login.html#signup" class="btn btn-primary btn-block">Sign up</a>
+            <a href="https://wa.me/971509207829" target="_blank" rel="noopener" class="mobile-contact-row">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +971 50 920 7829
+            </a>
+            <a href="mailto:hello@sakenni.com" class="mobile-contact-row">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@sakenni.com
+            </a>
+        </div>
+    </aside>
+
+    <main id="main-content">
+        <!-- HERO SECTION -->
+        <section id="heroSec" class="hero">
+            <img src="../photos/hero-residence.jpg" alt="Modern residential apartment building illuminated at dusk" class="hero-bg" width="1344" height="896" fetchpriority="high">
+            <div class="hero-scrim" aria-hidden="true"></div>
+
+            <div class="container hero-content">
+                <p class="hero-eyebrow">UAE Apartments &middot; Cairo Rooms &amp; Partitions</p>
+                <h1 class="hero-title">Sakenni <span class="hero-title-ar" lang="ar" dir="rtl">سكنّي</span></h1>
+                <p class="hero-subtitle">Discover the best rental apartments, private rooms, and shared partitions — clear details and direct inquiries in one place.</p>
+
+                <form id="heroSearchForm" class="hero-search" role="search" aria-label="Search rental listings">
+                    <div class="hero-search-field hero-search-query">
+                        <label for="heroSearchInput" class="sr-only">Location or property type</label>
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input type="search" id="heroSearchInput" placeholder="City or area (Dubai, Maadi…)">
+                    </div>
+                    <div class="hero-search-divider" aria-hidden="true"></div>
+                    <div class="hero-search-field hero-search-select">
+                        <label for="heroSearchType" class="sr-only">Listing type</label>
+                        <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                        <select id="heroSearchType">
+                            <option value="any">All Spaces</option>
+                            <option value="private_room">Private Room</option>
+                            <option value="partition">Partition</option>
+                            <option value="apartment">UAE Apartments</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary hero-search-btn">Search</button>
+                </form>
+
+                <div class="hero-quick-links" aria-label="Popular areas">
+                    <span class="quick-label">Popular:</span>
+                    <a href="../Property Details Page/property.html?id=uae-dubai" class="quick-chip">Dubai</a>
+                    <a href="../Property Details Page/property.html?id=uae-abu-dhabi" class="quick-chip">Abu Dhabi</a>
+                    <a href="../Rental Rooms Page/rooms.html?q=maadi" class="quick-chip">Maadi</a>
+                    <a href="../Rental Rooms Page/rooms.html?q=nasr+city" class="quick-chip">Nasr City</a>
+                    <a href="../Rental Rooms Page/rooms.html?q=heliopolis" class="quick-chip">Heliopolis</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDITORIAL RECOMMENDATION SPLIT -->
+        <section id="Text" class="editorial-split">
+            <div class="container editorial-grid reveal">
+                <div class="editorial-copy">
+                    <span class="eyebrow">Simple Room Discovery</span>
+                    <h2 class="editorial-quote">&ldquo;The best recommendation for renting rooms and partitions.&rdquo;</h2>
+                    <p class="editorial-body">You can find a lot of good quality rooms that are affordable and can suit you well — without digging through scattered posts or unclear listings.</p>
+                    <div class="editorial-actions">
+                        <a href="../Rental Rooms Page/rooms.html" class="btn btn-secondary">Browse Rooms</a>
+                        <a href="../Contact Page/contact.html" class="btn btn-outline">List or Inquire</a>
+                    </div>
+                </div>
+                <div class="editorial-media">
+                    <figure class="framed-photo">
+                        <img src="../photos/room.jpg" alt="Bright clean bedroom with natural daylight and wood flooring" width="800" height="533" loading="lazy" decoding="async">
+                        <figcaption class="photo-caption">
+                            <i class="fa-solid fa-house-chimney" aria-hidden="true"></i>
+                            Private rooms &amp; partitions ready to explore
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED UAE APARTMENT AREAS -->
+        <section id="CardsSec" class="listings-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="eyebrow">Featured Locations &middot; UAE</span>
+                        <h2 class="section-title">Explore Apartments Across the UAE</h2>
+                        <p class="section-subtitle">Key residential districts from Dubai to Ajman with Studio to 4-bedroom layouts.</p>
+                    </div>
+                    <a href="../Contact Page/contact.html?subject=UAE+Apartment+Inquiry" class="section-link">
+                        Request availability <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div id="uaeCardsGrid" class="cards-grid cards-grid-4 reveal">
+                    <!-- Populated from centralized SAKENNI_LISTINGS with fallback static markup below -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CAIRO ROOMS & PARTITIONS PREVIEW -->
+        <section class="rooms-preview-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="eyebrow">Featured Listings &middot; Cairo &amp; Giza</span>
+                        <h2 class="section-title">Rooms &amp; Partitions Ready to Browse</h2>
+                        <p class="section-subtitle">Compare furnished and unfurnished spaces by monthly price, area, and tenant preference.</p>
+                    </div>
+                    <a href="../Rental Rooms Page/rooms.html" class="section-link">
+                        View all 10 rooms <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div id="cairoPreviewGrid" class="cards-grid cards-grid-3 reveal"></div>
+            </div>
+        </section>
+
+        <!-- CTA BANNER -->
+        <section id="CTA" class="cta-section">
+            <div class="container">
+                <div class="cta-panel reveal">
+                    <div class="cta-copy">
+                        <span class="eyebrow">Full Directory</span>
+                        <h2 class="cta-title">Looking for a private room or shared partition?</h2>
+                        <p class="cta-desc">Open the rental rooms page to search by neighborhood, compare monthly prices, and filter by furnishing and gender preference.</p>
+                        <div class="cta-buttons">
+                            <a href="../Rental Rooms Page/rooms.html" class="btn btn-primary btn-lg">
+                                Rental Rooms <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://wa.me/971509207829" target="_blank" rel="noopener" class="btn btn-outline-light btn-lg">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Ask on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <div class="cta-art">
+                        <img src="../photos/room-illustration-opt.png" alt="Illustration of a furnished bedroom space" width="900" height="817" loading="lazy" decoding="async">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS (Grounded strictly in Sakenni's existing mission) -->
+        <section class="process-section">
+            <div class="container">
+                <div class="section-header section-header-centered reveal">
+                    <div>
+                        <span class="eyebrow">How Sakenni Works</span>
+                        <h2 class="section-title">A straightforward path to your next room</h2>
+                    </div>
+                </div>
+
+                <div class="process-grid reveal">
+                    <article class="process-card">
+                        <span class="process-step">01</span>
+                        <h3 class="process-title">Browse in one place</h3>
+                        <p class="process-desc">Filter private rooms, partitions, and apartment areas by location, budget, furnishing, and preference instead of scrolling through scattered posts.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-step">02</span>
+                        <h3 class="process-title">Review clear details</h3>
+                        <p class="process-desc">See monthly rent, space type, furnishing status, and tenant preference up front, and save your favorites to compare on your device.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-step">03</span>
+                        <h3 class="process-title">Connect directly</h3>
+                        <p class="process-desc">Reach out directly via WhatsApp, email, or the Sakenni contact form to confirm what is included and arrange a viewing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US -->
+        <section id="AboutUs" class="about-section">
+            <div class="container">
+                <div class="about-layout reveal">
+                    <div class="about-lead">
+                        <span class="eyebrow">About Us</span>
+                        <h2 class="section-title">Built to make finding a room simple</h2>
+                        <div class="about-direct">
+                            <a href="mailto:hello@sakenni.com" class="about-contact-item">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <span>hello@sakenni.com</span>
+                            </a>
+                            <a href="https://wa.me/971509207829" target="_blank" rel="noopener" class="about-contact-item">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                <span>+971 50 920 7829</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="about-body">
+                        <p>Sakenni was built to make finding a room simple. We know that renting a whole apartment isn&rsquo;t always what people need &mdash; sometimes it&rsquo;s a private room, sometimes it&rsquo;s a partition in a shared space, and finding either one usually means scattered posts, unreliable listings, and no real way to know what you&rsquo;re actually getting.</p>
+                        <p>Sakenni brings it all together in one place: real listings, clear details on what&rsquo;s included, and a straightforward way to connect directly with the person renting it out. Whether you&rsquo;re a student, a new arrival to the city, or just looking for something more affordable than a full apartment, Sakenni helps you find a place that feels like home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <img src="../photos/sakenni-logo-nav.png" alt="Sakenni Sharing" class="footer-brand-logo" width="221" height="36" loading="lazy">
+                    <p class="footer-brand-title">Sakenni-<span lang="ar">سكنّي</span></p>
+                    <p class="footer-desc">Rental apartments in the UAE and private rooms &amp; partitions in Cairo and Giza. Wishing you the best of luck finding your next home.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61592904162927&sk=about" class="social-circle" target="_blank" rel="noopener" aria-label="Sakenni on Facebook">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.instagram.com/sakenni_sharing/?hl=en" class="social-circle" target="_blank" rel="noopener" aria-label="Sakenni on Instagram">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/971509207829" class="social-circle" target="_blank" rel="noopener" aria-label="Contact Sakenni on WhatsApp">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="../Rental Rooms Page/rooms.html">Rooms &amp; Apartments</a></li>
+                        <li><a href="../Rental Rooms Page/rooms.html?saved=1">Saved Listings</a></li>
+                        <li><a href="#AboutUs">About Us</a></li>
+                        <li><a href="../Contact Page/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Locations</h3>
+                    <ul class="footer-links">
+                        <li><a href="../Property Details Page/property.html?id=uae-dubai">Dubai, UAE</a></li>
+                        <li><a href="../Property Details Page/property.html?id=uae-abu-dhabi">Abu Dhabi, UAE</a></li>
+                        <li><a href="../Property Details Page/property.html?id=uae-sharjah">Sharjah, UAE</a></li>
+                        <li><a href="../Property Details Page/property.html?id=uae-ajman">Ajman, UAE</a></li>
+                        <li><a href="../Rental Rooms Page/rooms.html?q=cairo">Cairo &amp; Giza Rooms</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@sakenni.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@sakenni.com</a></li>
+                        <li><a href="https://wa.me/971509207829" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +971 50 920 7829</a></li>
+                        <li><a href="../Login-Sign up Page/login.html"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Login / Sign up</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Sakenni-سكنّي. All rights reserved.</span>
+                <span>Clear listings &middot; Direct inquiries</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/listings-data.js"></script>
+    <script src="../scripts/shared.js"></script>
+    <script src="../page-transition.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

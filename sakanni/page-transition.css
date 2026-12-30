@@ -1,0 +1,39 @@
+/* Subtle, fast page transitions for Sakenni */
+
+body {
+    opacity: 0;
+    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.page-ready {
+    opacity: 1;
+}
+
+body.page-leaving {
+    opacity: 0;
+}
+
+#pageProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2.5px;
+    width: 0%;
+    background-color: #D9531E;
+    z-index: 9998;
+    pointer-events: none;
+    transition: width 260ms ease-out, opacity 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    body.page-ready,
+    body.page-leaving {
+        opacity: 1;
+        transition: none;
+    }
+
+    #pageProgress {
+        display: none;
+    }
+}

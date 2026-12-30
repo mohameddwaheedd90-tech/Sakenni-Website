@@ -1,0 +1,291 @@
+/* ==========================================================================
+   SAKENNI - CONTACT PAGE STYLES
+   Extends styles/design-system.css
+   ========================================================================== */
+
+.contact-hero {
+    background-color: var(--slate-deep);
+    background-image: linear-gradient(120deg, var(--slate-ink) 0%, var(--slate-deep) 62%, var(--slate-primary) 100%);
+    color: var(--white);
+    padding: 40px 0 64px;
+}
+
+.contact-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 18px;
+}
+
+.contact-breadcrumb a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.contact-breadcrumb i {
+    font-size: 0.68rem;
+}
+
+.contact-eyebrow {
+    color: #F6A888;
+}
+
+.contact-hero-title {
+    font-size: clamp(2rem, 3.8vw, 2.85rem);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.contact-hero-subtitle {
+    color: var(--on-dark-muted);
+    font-size: 1.04rem;
+    max-width: 58ch;
+}
+
+/* Main two-column section */
+.contact-main {
+    margin-top: -32px;
+    padding-bottom: 84px;
+    position: relative;
+    z-index: 10;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.contact-form-card,
+.contact-info-card,
+.faq-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow-md);
+}
+
+.contact-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contact-form-card h2,
+.contact-info-card h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.card-intro {
+    font-size: 0.94rem;
+    color: var(--ink-secondary);
+    margin-bottom: 24px;
+}
+
+.context-banner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background-color: var(--cream);
+    border: 1px solid var(--border-strong);
+    color: var(--slate-ink);
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.context-banner[hidden] {
+    display: none;
+}
+
+.context-banner i {
+    color: var(--terracotta);
+}
+
+/* Direct Channels */
+.direct-channels {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.channel-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background-color: var(--cream-light);
+    transition: border-color var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast);
+}
+
+.channel-card:hover {
+    border-color: var(--slate-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-xs);
+}
+
+.channel-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--terracotta-soft);
+    color: var(--terracotta);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.channel-whatsapp .channel-icon {
+    background-color: #E7F5EC;
+    color: #1E7E45;
+}
+
+.channel-body {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.channel-body strong {
+    font-family: var(--font-display);
+    font-size: 0.96rem;
+    color: var(--slate-ink);
+}
+
+.channel-body span {
+    font-size: 0.9rem;
+    color: var(--ink-secondary);
+}
+
+.channel-arrow {
+    margin-left: auto;
+    color: var(--ink-muted);
+    font-size: 0.82rem;
+}
+
+.social-strip {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.social-strip-label {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--slate-ink);
+}
+
+.social-strip-icons {
+    display: flex;
+    gap: 8px;
+}
+
+.social-light {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    color: var(--slate-deep);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--t-fast);
+}
+
+.social-light:hover {
+    background-color: var(--terracotta);
+    border-color: var(--terracotta);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* FAQ Accordion */
+.faq-card {
+    box-shadow: var(--shadow-sm);
+    padding: 26px 28px;
+}
+
+.faq-card h3 {
+    font-size: 1.18rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.faq-item {
+    border-top: 1px solid var(--border);
+    padding: 14px 0;
+}
+
+.faq-item:last-child {
+    padding-bottom: 2px;
+}
+
+.faq-item summary {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--slate-ink);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 1.2rem;
+    color: var(--terracotta);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    margin-top: 10px;
+    font-size: 0.91rem;
+    color: var(--ink-secondary);
+    line-height: 1.65;
+}
+
+@media (max-width: 920px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .contact-form-card,
+    .contact-info-card,
+    .faq-card {
+        padding: 24px 20px;
+    }
+}
